@@ -1,0 +1,49 @@
+<div class="screen-title" style="margin-bottom: 24px;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">ノート管理</h1>
+</div>
+
+<div class="card" style="padding: 0; overflow: hidden;">
+    <table style="width: 100%; border-collapse: collapse;">
+        <thead>
+            <tr style="background: var(--color-hover-tint); border-bottom: 1px solid var(--color-border-light);">
+                <th style="text-align: left; padding: 16px; font-size: 14px; color: var(--color-text-secondary);">ID</th>
+                <th style="text-align: left; padding: 16px; font-size: 14px; color: var(--color-text-secondary);">利用者・更新日</th>
+                <th style="text-align: left; padding: 16px; font-size: 14px; color: var(--color-text-secondary);">入力率</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border-light);">
+                <td style="padding: 16px;">101</td>
+                <td style="padding: 16px;">
+                    <div style="font-weight: bold;">山田 太郎</div>
+                    <div style="font-size: 12px; color: var(--color-text-secondary);">2026/02/20 更新</div>
+                </td>
+                <td style="padding: 16px;">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <div style="flex: 1; height: 8px; background: var(--color-border-light); border-radius: 4px; overflow: hidden; max-width: 100px;">
+                            <div style="width: 80%; height: 100%; background: var(--color-primary);"></div>
+                        </div>
+                        <span style="font-size: 12px; font-weight: bold;">80%</span>
+                    </div>
+                    <button class="btn btn-secondary" style="margin-top: 8px; font-size: 12px; padding: 2px 8px; width: auto;" onclick="app.navigate('note_view')">閲覧</button>
+                </td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--color-border-light);">
+                <td style="padding: 16px;">102</td>
+                <td style="padding: 16px;">
+                    <div style="font-weight: bold;">鈴木 花子</div>
+                    <div style="font-size: 12px; color: var(--color-text-secondary);">2026/02/19 更新</div>
+                </td>
+                <td style="padding: 16px;">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <div style="flex: 1; height: 8px; background: var(--color-border-light); border-radius: 4px; overflow: hidden; max-width: 100px;">
+                            <div style="width: 30%; height: 100%; background: var(--color-warning);"></div>
+                        </div>
+                        <span style="font-size: 12px; font-weight: bold;">30%</span>
+                    </div>
+                    <button class="btn btn-secondary" style="margin-top: 8px; font-size: 12px; padding: 2px 8px; width: auto;" onclick="app.navigate('note_view')">閲覧</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

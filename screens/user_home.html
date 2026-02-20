@@ -1,0 +1,59 @@
+<div class="screen-title" style="margin-bottom: 32px;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">おかえりなさい、山田様</h1>
+    <p class="text-muted" style="margin-top: 8px;">最終更新：2026年2月20日</p>
+</div>
+
+<div class="card" style="margin-bottom: 24px; padding: 24px;">
+    <div style="display: flex; align-items: center; justify-content: space-between;">
+        <div>
+            <h3 style="margin-bottom: 8px;">エンディングノート完成度</h3>
+            <div style="font-size: 32px; font-weight: bold; color: var(--color-primary);">42%</div>
+        </div>
+        <div style="width: 120px; height: 12px; background: var(--color-border-light); border-radius: 6px; overflow: hidden;">
+            <div style="width: 42%; height: 100%; background: var(--color-primary);"></div>
+        </div>
+    </div>
+    <div style="margin-top: 16px;">
+        <button class="btn btn-primary" onclick="app.navigate('note_edit')">続きを書く</button>
+    </div>
+</div>
+
+<div class="grid-menu" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;">
+    <div class="grid-menu-item" onclick="app.navigate('note_edit')" style="text-align: center; padding: 24px; background: white; border-radius: 8px; box-shadow: var(--shadow-1); cursor: pointer; transition: transform 0.2s;">
+        <span class="material-icons" style="font-size: 40px; color: var(--color-primary); margin-bottom: 12px;">edit_note</span>
+        <h3 style="font-size: 16px; margin-bottom: 4px;">ノートを書く</h3>
+        <p class="text-muted" style="font-size: 12px;">質問に答えて簡単作成</p>
+    </div>
+    
+    <div class="grid-menu-item" onclick="app.navigate('note_view')" style="text-align: center; padding: 24px; background: white; border-radius: 8px; box-shadow: var(--shadow-1); cursor: pointer; transition: transform 0.2s;">
+        <span class="material-icons" style="font-size: 40px; color: var(--color-info); margin-bottom: 12px;">visibility</span>
+        <h3 style="font-size: 16px; margin-bottom: 4px;">ノートを見る</h3>
+        <p class="text-muted" style="font-size: 12px;">作成した内容を確認</p>
+    </div>
+    
+    <div class="grid-menu-item" onclick="app.navigate('note_print')" style="text-align: center; padding: 24px; background: white; border-radius: 8px; box-shadow: var(--shadow-1); cursor: pointer; transition: transform 0.2s;">
+        <span class="material-icons" style="font-size: 40px; color: var(--color-warning); margin-bottom: 12px;">print</span>
+        <h3 style="font-size: 16px; margin-bottom: 4px;">印刷・送る</h3>
+        <p class="text-muted" style="font-size: 12px;">PDF出力・共有</p>
+    </div>
+    
+    <div class="grid-menu-item" onclick="app.navigate('expert_list')" style="text-align: center; padding: 24px; background: white; border-radius: 8px; box-shadow: var(--shadow-1); cursor: pointer; transition: transform 0.2s;">
+        <span class="material-icons" style="font-size: 40px; color: var(--color-success); margin-bottom: 12px;">support_agent</span>
+        <h3 style="font-size: 16px; margin-bottom: 4px;">専門家に相談</h3>
+        <p class="text-muted" style="font-size: 12px;">プロがサポート</p>
+    </div>
+</div>
+
+<script>
+    // Simulate recommendation dialog
+    setTimeout(() => {
+        const hasShown = sessionStorage.getItem('recommendationShown');
+        if (!hasShown) {
+            app.showDialog('おすすめ', '「資産」についての項目が未記入です。\n入力を進めませんか？', [
+                { label: 'はい', onClick: () => app.navigate('note_edit') },
+                { label: 'あとで', class: 'btn btn-secondary' }
+            ]);
+            sessionStorage.setItem('recommendationShown', 'true');
+        }
+    }, 1500);
+</script>

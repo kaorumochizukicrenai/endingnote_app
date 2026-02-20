@@ -1,0 +1,48 @@
+<div class="screen-title" style="margin-bottom: 24px;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">利用者アカウント管理</h1>
+</div>
+
+<div class="card" style="margin-bottom: 24px;">
+    <div class="form-group flex-gap" style="margin-bottom: 0;">
+        <input type="text" placeholder="名前、メールアドレスで検索" style="flex: 1;">
+        <button class="btn btn-secondary" style="width: auto; padding: 0 16px;">
+            <span class="material-icons">search</span>
+        </button>
+    </div>
+</div>
+
+<div class="card" style="padding: 0; overflow: hidden;">
+    <table style="width: 100%; border-collapse: collapse;">
+        <thead>
+            <tr style="background: var(--color-hover-tint); border-bottom: 1px solid var(--color-border-light);">
+                <th style="text-align: left; padding: 16px; font-size: 14px; color: var(--color-text-secondary);">ID</th>
+                <th style="text-align: left; padding: 16px; font-size: 14px; color: var(--color-text-secondary);">名前・メール</th>
+                <th style="text-align: right; padding: 16px; font-size: 14px; color: var(--color-text-secondary);">操作</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="border-bottom: 1px solid var(--color-border-light);">
+                <td style="padding: 16px;">101</td>
+                <td style="padding: 16px;">
+                    <div style="font-weight: bold;">山田 太郎</div>
+                    <div style="font-size: 12px; color: var(--color-text-secondary);">yamada@example.com</div>
+                </td>
+                <td style="padding: 16px; text-align: right;">
+                    <button class="btn btn-secondary" style="width: auto; padding: 4px 12px; font-size: 12px; margin-right: 8px;" onclick="app.showDialog('詳細', 'ユーザー詳細情報ダイアログ')">詳細</button>
+                    <button class="btn btn-danger" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.showDialog('強制退会', '本当にこのユーザーを退会させますか？', [{label: '退会させる', class: 'btn btn-danger'}, {label: 'キャンセル', class: 'btn btn-secondary'}])">退会</button>
+                </td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--color-border-light);">
+                <td style="padding: 16px;">102</td>
+                <td style="padding: 16px;">
+                    <div style="font-weight: bold;">鈴木 花子</div>
+                    <div style="font-size: 12px; color: var(--color-text-secondary);">suzuki@example.com</div>
+                </td>
+                <td style="padding: 16px; text-align: right;">
+                    <button class="btn btn-secondary" style="width: auto; padding: 4px 12px; font-size: 12px; margin-right: 8px;" onclick="app.showDialog('詳細', 'ユーザー詳細情報ダイアログ')">詳細</button>
+                    <button class="btn btn-danger" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.showDialog('強制退会', '本当にこのユーザーを退会させますか？', [{label: '退会させる', class: 'btn btn-danger'}, {label: 'キャンセル', class: 'btn btn-secondary'}])">退会</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ending Note App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <header id="app-header" class="hidden">
+            <div class="header-logo" onclick="app.goHome()">Ending Note</div>
+            <button class="header-menu-btn" onclick="app.toggleMenu()">
+                <span class="material-icons">menu</span>
+            </button>
+        </header>
+
+        <nav id="app-menu">
+            <button class="menu-close-btn" onclick="app.toggleMenu()">
+                <span class="material-icons">close</span>
+            </button>
+            <ul class="menu-list" id="menu-items">
+                <!-- Menu items will be injected by JS -->
+            </ul>
+        </nav>
+
+        <main id="app-main">
+            <div class="text-center" style="margin-top: 5rem;">
+                <span class="material-icons" style="font-size: 48px; color: var(--color-primary); animation: spin 1s infinite linear;">sync</span>
+            </div>
+        </main>
+
+        <footer id="app-footer">
+            &copy; 2026 Ending Note App
+        </footer>
+
+        <div id="app-dialog">
+            <div class="dialog-content">
+                <h3 id="dialog-title">Title</h3>
+                <p id="dialog-message" class="text-muted">Message</p>
+                <div class="dialog-actions" id="dialog-actions">
+                    <button class="btn btn-secondary" onclick="app.closeDialog()">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <style>
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+    </style>
+</body>
+</html>

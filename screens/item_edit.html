@@ -1,0 +1,68 @@
+<div class="screen-title" style="margin-bottom: 24px;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">入力項目編集</h1>
+</div>
+
+<div class="card" style="padding: 32px;">
+    <div class="form-group">
+        <label class="form-label">項目名</label>
+        <input type="text" value="氏名">
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">所属カテゴリ</label>
+        <select>
+            <option selected>基本情報</option>
+            <option>資産・相続</option>
+            <option>医療・介護</option>
+            <option>葬儀・お墓</option>
+            <option>メッセージ</option>
+        </select>
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">レベル（重要度）</label>
+        <select>
+            <option selected>Level 1 (必須)</option>
+            <option>Level 2 (推奨)</option>
+            <option>Level 3 (詳細)</option>
+        </select>
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">入力タイプ</label>
+        <select onchange="const area = document.getElementById('options-area'); if(this.value === 'select') { area.style.display = 'block'; } else { area.style.display = 'none'; }">
+            <option value="text" selected>テキスト (1行)</option>
+            <option value="textarea">テキスト (複数行)</option>
+            <option value="number">数値</option>
+            <option value="date">日付</option>
+            <option value="select">選択肢</option>
+        </select>
+    </div>
+    
+    <div id="options-area" style="display: none; background: var(--color-hover-tint); padding: 16px; border-radius: 8px; margin-bottom: 24px;">
+        <label class="form-label" style="margin-bottom: 8px;">選択肢設定</label>
+        <div style="margin-bottom: 8px;">
+            <div style="display: flex; gap: 8px; margin-bottom: 8px;">
+                <input type="text" placeholder="選択肢1" style="flex: 1;">
+                <button class="btn btn-danger" style="width: auto; padding: 0 12px;"><span class="material-icons" style="font-size: 16px;">close</span></button>
+            </div>
+            <div style="display: flex; gap: 8px; margin-bottom: 8px;">
+                <input type="text" placeholder="選択肢2" style="flex: 1;">
+                <button class="btn btn-danger" style="width: auto; padding: 0 12px;"><span class="material-icons" style="font-size: 16px;">close</span></button>
+            </div>
+        </div>
+        <button class="btn btn-secondary" style="width: 100%; font-size: 14px; padding: 8px;">
+            <span class="material-icons" style="font-size: 16px; vertical-align: middle;">add</span> 選択肢を追加
+        </button>
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">補足説明</label>
+        <textarea rows="2" placeholder="入力時のヒントとして表示されます"></textarea>
+    </div>
+
+    <div style="display: flex; gap: 16px; margin-top: 32px;">
+        <button class="btn btn-secondary" style="flex: 1;" onclick="history.back()">キャンセル</button>
+        <button class="btn btn-primary" style="flex: 2;" onclick="app.showDialog('保存完了', '入力項目を更新しました。', [{label: 'OK', onClick: () => history.back()}])">保存する</button>
+    </div>
+</div>

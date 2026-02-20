@@ -1,0 +1,52 @@
+<div class="screen-title" style="margin-bottom: 24px; display: flex; justify-content: space-between; align-items: center;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">ノート入力内容編集</h1>
+    <button class="btn btn-primary" style="width: auto; padding: 8px 16px; font-size: 14px;" onclick="app.navigate('item_edit')">
+        <span class="material-icons" style="font-size: 18px; vertical-align: middle;">add</span> 新規追加
+    </button>
+</div>
+
+<div class="card" style="padding: 0; overflow: hidden;">
+    <div style="background: var(--color-hover-tint); padding: 12px 16px; border-bottom: 1px solid var(--color-border-light); font-weight: bold; color: var(--color-text-secondary); font-size: 14px;">
+        基本情報 / Level 1 (必須)
+    </div>
+    <div style="border-bottom: 1px solid var(--color-border-light); padding: 16px; display: flex; justify-content: space-between; align-items: center;">
+        <div style="flex: 1;">
+            <div style="font-weight: bold; margin-bottom: 4px;">氏名</div>
+            <div style="display: flex; gap: 8px;">
+                <span class="badge badge-text">テキスト (1行)</span>
+            </div>
+        </div>
+        <div style="display: flex; gap: 8px;">
+            <button class="btn btn-secondary" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.navigate('item_edit')">編集</button>
+            <button class="btn btn-danger" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.showDialog('削除確認', '本当に削除しますか？')">削除</button>
+        </div>
+    </div>
+    <div style="border-bottom: 1px solid var(--color-border-light); padding: 16px; display: flex; justify-content: space-between; align-items: center;">
+        <div style="flex: 1;">
+            <div style="font-weight: bold; margin-bottom: 4px;">生年月日</div>
+            <div style="display: flex; gap: 8px;">
+                <span class="badge badge-text" style="background-color: #666;">日付</span>
+            </div>
+        </div>
+        <div style="display: flex; gap: 8px;">
+            <button class="btn btn-secondary" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.navigate('item_edit')">編集</button>
+            <button class="btn btn-danger" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.showDialog('削除確認', '本当に削除しますか？')">削除</button>
+        </div>
+    </div>
+
+    <div style="background: var(--color-hover-tint); padding: 12px 16px; border-bottom: 1px solid var(--color-border-light); border-top: 1px solid var(--color-border-light); font-weight: bold; color: var(--color-text-secondary); font-size: 14px; margin-top: -1px;">
+        医療・介護 / Level 1 (必須)
+    </div>
+    <div style="padding: 16px; display: flex; justify-content: space-between; align-items: center;">
+        <div style="flex: 1;">
+            <div style="font-weight: bold; margin-bottom: 4px;">延命治療の希望</div>
+            <div style="display: flex; gap: 8px;">
+                <span class="badge badge-select">選択肢</span>
+            </div>
+        </div>
+        <div style="display: flex; gap: 8px;">
+            <button class="btn btn-secondary" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.navigate('item_edit')">編集</button>
+            <button class="btn btn-danger" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.showDialog('削除確認', '本当に削除しますか？')">削除</button>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,32 @@
+<div class="card" style="max-width: 400px; margin: 4rem auto 2rem; border-radius: 12px; box-shadow: var(--shadow-3);">
+    <div class="text-center mb-1">
+        <h1 style="color: var(--color-primary); font-family: var(--font-serif); font-size: 24px; margin-bottom: 8px;">新規アカウント作成</h1>
+        <p class="text-muted">あなただけのエンディングノートを。</p>
+    </div>
+
+    <div class="form-group" style="margin-top: 24px;">
+        <label class="form-label">メールアドレス</label>
+        <input type="email" value="newuser@example.com" readonly style="background-color: var(--color-hover-tint); color: var(--color-text-secondary);">
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">お名前</label>
+        <input type="text" placeholder="例：山田 太郎">
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">パスワード</label>
+        <input type="password" placeholder="8文字以上の英数字">
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">パスワード（確認）</label>
+        <input type="password" placeholder="もう一度入力してください">
+    </div>
+    
+    <button class="btn btn-primary" onclick="app.navigate('tutorial')" style="margin-top: 32px;">アカウントを作成して始める</button>
+    
+    <div class="mt-1 text-center" style="margin-top: 24px;">
+        <a href="#login" onclick="app.navigate('login')" style="color: var(--color-primary); text-decoration: none;">ログイン画面に戻る</a>
+    </div>
+</div>

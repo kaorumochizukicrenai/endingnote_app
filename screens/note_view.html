@@ -1,0 +1,51 @@
+<div class="screen-title" style="margin-bottom: 24px;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">ノートを見る</h1>
+</div>
+
+<div style="display: flex; justify-content: center; align-items: center; gap: 24px; margin-bottom: 24px;">
+    <button class="btn btn-secondary" style="width: auto; padding: 8px 16px; border-radius: 20px;">
+        <span class="material-icons">chevron_left</span>
+    </button>
+    <span style="font-weight: bold; font-family: var(--font-base);">1 / 5</span>
+    <button class="btn btn-secondary" style="width: auto; padding: 8px 16px; border-radius: 20px;">
+        <span class="material-icons">chevron_right</span>
+    </button>
+</div>
+
+<div class="card" style="width: 100%; aspect-ratio: 1/1.414; background: white; padding: 32px; box-shadow: var(--shadow-2); margin: 0 auto; max-width: 600px; position: relative;">
+    <!-- Binder holes effect -->
+    <div style="position: absolute; left: 16px; top: 0; bottom: 0; width: 24px; display: flex; flex-direction: column; justify-content: space-evenly;">
+        <div style="width: 12px; height: 12px; background: #eee; border-radius: 50%; box-shadow: inset 1px 1px 2px rgba(0,0,0,0.2);"></div>
+        <div style="width: 12px; height: 12px; background: #eee; border-radius: 50%; box-shadow: inset 1px 1px 2px rgba(0,0,0,0.2);"></div>
+        <div style="width: 12px; height: 12px; background: #eee; border-radius: 50%; box-shadow: inset 1px 1px 2px rgba(0,0,0,0.2);"></div>
+    </div>
+
+    <div style="padding-left: 32px;">
+        <h1 style="text-align: center; font-family: var(--font-serif); border-bottom: 2px solid var(--color-text-primary); padding-bottom: 16px; margin-bottom: 32px;">エンディングノート</h1>
+        
+        <div style="margin-bottom: 32px;">
+            <h3 style="font-family: var(--font-serif); border-bottom: 1px solid var(--color-border); padding-bottom: 8px; margin-bottom: 16px;">基本情報</h3>
+            <div style="display: grid; grid-template-columns: 100px 1fr; gap: 8px; font-family: var(--font-serif);">
+                <div style="color: var(--color-text-secondary);">氏名</div>
+                <div>山田 太郎</div>
+                <div style="color: var(--color-text-secondary);">生年月日</div>
+                <div>1950年1月1日</div>
+                <div style="color: var(--color-text-secondary);">本籍地</div>
+                <div>東京都千代田区</div>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 32px;">
+            <h3 style="font-family: var(--font-serif); border-bottom: 1px solid var(--color-border); padding-bottom: 8px; margin-bottom: 16px;">医療・介護</h3>
+            <div style="display: grid; grid-template-columns: 100px 1fr; gap: 8px; font-family: var(--font-serif);">
+                <div style="color: var(--color-text-secondary);">かかりつけ医</div>
+                <div>山田病院</div>
+                <div style="color: var(--color-text-secondary);">延命治療</div>
+                <div>希望しない</div>
+            </div>
+            <div style="margin-top: 16px; padding: 16px; background: var(--color-hover-tint); border-radius: 4px; font-family: var(--font-serif); font-size: 14px; line-height: 1.6;">
+                <p>家族には負担をかけたくありません。自然な形での最期を望みます。</p>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,31 @@
+<div class="screen-title" style="margin-bottom: 24px;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">印刷・送る</h1>
+</div>
+
+<div class="card" style="text-align: center; margin-bottom: 24px; padding: 32px;">
+    <span class="material-icons" style="font-size: 64px; color: var(--color-error); margin-bottom: 16px;">picture_as_pdf</span>
+    <h3 style="margin-bottom: 8px;">PDFダウンロード</h3>
+    <p class="text-muted" style="margin-bottom: 24px;">作成したエンディングノートをPDFファイルとして<br>お手元の端末に保存します。</p>
+    <button class="btn btn-primary" style="max-width: 200px; margin: 0 auto;" onclick="app.showDialog('ダウンロード', 'PDFファイルの生成を開始しました。\n完了までしばらくお待ちください。')">
+        <span class="material-icons" style="vertical-align: middle; margin-right: 8px;">download</span>ダウンロード
+    </button>
+</div>
+
+<div class="card" style="padding: 24px;">
+    <h3 style="border-bottom: 1px solid var(--color-border-light); padding-bottom: 12px; margin-bottom: 24px;">メールで送る</h3>
+    <div class="form-group">
+        <label class="form-label">送信先メールアドレス</label>
+        <input type="email" placeholder="friend@example.com">
+    </div>
+    <div class="form-group">
+        <label class="form-label">件名</label>
+        <input type="text" value="エンディングノートの共有">
+    </div>
+    <div class="form-group">
+        <label class="form-label">メッセージ</label>
+        <textarea placeholder="エンディングノートを送ります。ご確認ください。" rows="4"></textarea>
+    </div>
+    <button class="btn btn-primary" onclick="app.showDialog('送信完了', 'メールを送信しました。')">
+        <span class="material-icons" style="vertical-align: middle; margin-right: 8px;">send</span>送信する
+    </button>
+</div>

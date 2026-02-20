@@ -1,0 +1,45 @@
+<div class="screen-title" style="margin-bottom: 24px;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">AI質問編集</h1>
+</div>
+
+<div class="card" style="padding: 32px;">
+    <div class="form-group">
+        <label class="form-label">タイトル（管理用）</label>
+        <input type="text" value="介護の希望について">
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">質問文</label>
+        <textarea rows="4">介護が必要になった場合、自宅で過ごすことを希望しますか？</textarea>
+        <p class="text-muted" style="font-size: 12px; margin-top: 4px;">利用者に表示される質問文です。</p>
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">選択肢</label>
+        <div style="background: var(--color-hover-tint); padding: 16px; border-radius: 8px;">
+            <div style="display: flex; align-items: center; margin-bottom: 8px;">
+                <span class="material-icons" style="color: var(--color-text-secondary); margin-right: 8px;">drag_indicator</span>
+                <input type="text" value="可能な限り自宅で過ごしたい" style="flex: 1;">
+                <span class="material-icons" style="color: var(--color-error); margin-left: 8px; cursor: pointer;">delete</span>
+            </div>
+            <div style="display: flex; align-items: center; margin-bottom: 8px;">
+                <span class="material-icons" style="color: var(--color-text-secondary); margin-right: 8px;">drag_indicator</span>
+                <input type="text" value="施設に入居したい" style="flex: 1;">
+                <span class="material-icons" style="color: var(--color-error); margin-left: 8px; cursor: pointer;">delete</span>
+            </div>
+            <div style="display: flex; align-items: center; margin-bottom: 8px;">
+                <span class="material-icons" style="color: var(--color-text-secondary); margin-right: 8px;">drag_indicator</span>
+                <input type="text" value="家族と相談して決めたい" style="flex: 1;">
+                <span class="material-icons" style="color: var(--color-error); margin-left: 8px; cursor: pointer;">delete</span>
+            </div>
+            <button class="btn btn-secondary" style="width: 100%; margin-top: 8px; font-size: 14px; padding: 8px;">
+                <span class="material-icons" style="font-size: 16px; vertical-align: middle;">add</span> 選択肢を追加
+            </button>
+        </div>
+    </div>
+
+    <div style="display: flex; gap: 16px; margin-top: 32px;">
+        <button class="btn btn-secondary" style="flex: 1;" onclick="history.back()">キャンセル</button>
+        <button class="btn btn-primary" style="flex: 2;" onclick="app.showDialog('保存完了', '質問を保存しました。', [{label: 'OK', onClick: () => history.back()}])">保存する</button>
+    </div>
+</div>

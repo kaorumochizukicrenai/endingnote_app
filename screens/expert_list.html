@@ -1,0 +1,60 @@
+<div class="screen-title" style="margin-bottom: 24px;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">専門家に相談</h1>
+</div>
+
+<div class="tab-nav" style="margin-bottom: 24px;">
+    <div class="tab-item active" onclick="this.parentElement.querySelectorAll('.tab-item').forEach(e => e.classList.remove('active')); this.classList.add('active');">おすすめ専門家</div>
+    <div class="tab-item" onclick="this.parentElement.querySelectorAll('.tab-item').forEach(e => e.classList.remove('active')); this.classList.add('active');">すべての専門家</div>
+</div>
+
+<div class="card" style="margin-bottom: 24px;">
+    <div class="form-group flex-gap" style="margin-bottom: 0;">
+        <input type="text" placeholder="名前、分野、地域で検索" style="flex: 1;">
+        <button class="btn btn-primary" style="width: auto; padding: 0 24px;" onclick="app.showDialog('検索', '専門家を検索しています...')">
+            <span class="material-icons">search</span>
+        </button>
+    </div>
+</div>
+
+<div class="expert-list">
+    <div class="card expert-item" onclick="app.navigate('expert_detail')" style="display: flex; gap: 16px; align-items: flex-start; padding: 24px; cursor: pointer; transition: transform 0.2s;">
+        <div class="expert-img" style="width: 80px; height: 80px; background: #E0E0E0; border-radius: 50%; flex-shrink: 0; background-image: url('https://placehold.co/80x80/2E7D32/FFF?text=S'); background-size: cover;"></div>
+        <div class="expert-info" style="flex: 1;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                <h4 style="font-size: 18px; margin: 0; font-family: var(--font-serif);">佐藤 健一 弁護士</h4>
+                <span class="badge badge-select">おすすめ</span>
+            </div>
+            <p style="font-size: 14px; color: var(--color-text-secondary); margin-bottom: 8px;">
+                <span class="material-icons" style="font-size: 14px; vertical-align: middle;">location_on</span> 東京都千代田区
+                <span style="margin: 0 8px;">|</span>
+                相続・遺言・成年後見
+            </p>
+            <p style="font-size: 14px; line-height: 1.6;">遺言書作成の経験豊富です。丁寧なヒアリングを心がけています。</p>
+        </div>
+        <div style="align-self: center;">
+            <span class="material-icons" style="color: var(--color-primary);">chevron_right</span>
+        </div>
+    </div>
+
+    <div class="card expert-item" onclick="app.navigate('expert_detail')" style="display: flex; gap: 16px; align-items: flex-start; padding: 24px; cursor: pointer; transition: transform 0.2s;">
+        <div class="expert-img" style="width: 80px; height: 80px; background: #E0E0E0; border-radius: 50%; flex-shrink: 0; background-image: url('https://placehold.co/80x80/1565C0/FFF?text=T'); background-size: cover;"></div>
+        <div class="expert-info" style="flex: 1;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                <h4 style="font-size: 18px; margin: 0; font-family: var(--font-serif);">鈴木 誠 税理士</h4>
+            </div>
+            <p style="font-size: 14px; color: var(--color-text-secondary); margin-bottom: 8px;">
+                <span class="material-icons" style="font-size: 14px; vertical-align: middle;">location_on</span> 神奈川県横浜市
+                <span style="margin: 0 8px;">|</span>
+                相続税・贈与税
+            </p>
+            <p style="font-size: 14px; line-height: 1.6;">複雑な相続税の計算や節税対策、お任せください。</p>
+        </div>
+        <div style="align-self: center;">
+            <span class="material-icons" style="color: var(--color-primary);">chevron_right</span>
+        </div>
+    </div>
+</div>
+
+<div class="text-center" style="margin-top: 24px;">
+    <button class="btn btn-secondary" style="width: auto; padding: 8px 32px;" onclick="app.showDialog('読み込み', 'さらに専門家を表示します')">もっと見る</button>
+</div>

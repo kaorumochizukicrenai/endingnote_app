@@ -1,0 +1,47 @@
+<div class="screen-title" style="margin-bottom: 24px; display: flex; justify-content: space-between; align-items: center;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">AIヒアリング設定</h1>
+    <button class="btn btn-primary" style="width: auto; padding: 8px 16px; font-size: 14px;" onclick="app.navigate('ai_edit')">
+        <span class="material-icons" style="font-size: 18px; vertical-align: middle;">add</span> 新規追加
+    </button>
+</div>
+
+<div class="tab-nav" style="margin-bottom: 24px;">
+    <div class="tab-item active" onclick="this.parentElement.querySelectorAll('.tab-item').forEach(e => e.classList.remove('active')); this.classList.add('active');">Level 1 (必須)</div>
+    <div class="tab-item" onclick="this.parentElement.querySelectorAll('.tab-item').forEach(e => e.classList.remove('active')); this.classList.add('active');">Level 2 (推奨)</div>
+    <div class="tab-item" onclick="this.parentElement.querySelectorAll('.tab-item').forEach(e => e.classList.remove('active')); this.classList.add('active');">Level 3 (詳細)</div>
+</div>
+
+<div class="card" style="padding: 0; overflow: hidden;">
+    <div style="border-bottom: 1px solid var(--color-border-light); padding: 16px; display: flex; justify-content: space-between; align-items: center;">
+        <div style="flex: 1;">
+            <div style="font-weight: bold; margin-bottom: 4px;">Q1. 介護の希望について</div>
+            <div style="font-size: 12px; color: var(--color-text-secondary);">自宅か施設かの意向を確認</div>
+        </div>
+        <div style="display: flex; gap: 8px;">
+            <button class="btn btn-secondary" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.navigate('ai_edit')">編集</button>
+            <button class="btn btn-danger" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.showDialog('削除確認', '本当に削除しますか？')">削除</button>
+        </div>
+    </div>
+    
+    <div style="border-bottom: 1px solid var(--color-border-light); padding: 16px; display: flex; justify-content: space-between; align-items: center;">
+        <div style="flex: 1;">
+            <div style="font-weight: bold; margin-bottom: 4px;">Q2. 延命治療について</div>
+            <div style="font-size: 12px; color: var(--color-text-secondary);">胃ろうなどの希望を確認</div>
+        </div>
+        <div style="display: flex; gap: 8px;">
+            <button class="btn btn-secondary" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.navigate('ai_edit')">編集</button>
+            <button class="btn btn-danger" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.showDialog('削除確認', '本当に削除しますか？')">削除</button>
+        </div>
+    </div>
+
+    <div style="padding: 16px; display: flex; justify-content: space-between; align-items: center;">
+        <div style="flex: 1;">
+            <div style="font-weight: bold; margin-bottom: 4px;">Q3. 葬儀の希望</div>
+            <div style="font-size: 12px; color: var(--color-text-secondary);">形式、規模などの希望</div>
+        </div>
+        <div style="display: flex; gap: 8px;">
+            <button class="btn btn-secondary" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.navigate('ai_edit')">編集</button>
+            <button class="btn btn-danger" style="width: auto; padding: 4px 12px; font-size: 12px;" onclick="app.showDialog('削除確認', '本当に削除しますか？')">削除</button>
+        </div>
+    </div>
+</div>

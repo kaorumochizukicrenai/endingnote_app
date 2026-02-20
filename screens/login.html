@@ -1,0 +1,28 @@
+<div class="card" style="max-width: 400px; margin: 4rem auto 2rem; border-radius: 12px; box-shadow: var(--shadow-3);">
+    <div class="text-center mb-1">
+        <h1 style="color: var(--color-primary); font-family: var(--font-serif); font-size: 32px; margin-bottom: 8px;">Ending Note</h1>
+        <p class="text-muted">大切な想いを、未来へつなぐ。</p>
+    </div>
+
+    <h2 class="screen-title" style="font-size: 20px; border-bottom: 1px solid var(--color-border-light); padding-bottom: 16px; margin-bottom: 24px;">ログイン</h2>
+    
+    <div class="form-group">
+        <label class="form-label">メールアドレス</label>
+        <input type="email" placeholder="example@email.com">
+    </div>
+    
+    <div class="form-group">
+        <label class="form-label">パスワード</label>
+        <input type="password" placeholder="********">
+    </div>
+    
+    <button class="btn btn-primary" onclick="app.login('user')" style="margin-top: 32px;">利用者としてログイン</button>
+    <button class="btn btn-secondary mt-1" onclick="app.login('admin')">管理者としてログイン</button>
+    
+    <div class="mt-1 text-center" style="margin-top: 24px;">
+        <a href="#register" onclick="app.navigate('register')" style="color: var(--color-primary); text-decoration: none; font-weight: bold;">新規利用者アカウント作成</a>
+    </div>
+    <div class="text-center" style="margin-top: 12px;">
+        <a href="#reset" onclick="app.navigate('reset')" style="color: var(--color-text-secondary); text-decoration: none; font-size: 14px;">パスワードをお忘れの方</a>
+    </div>
+</div>

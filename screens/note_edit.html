@@ -1,0 +1,60 @@
+<div class="screen-title" style="margin-bottom: 24px;">
+    <h1 style="font-family: var(--font-serif); color: var(--color-primary-dark); font-size: 24px;">ノートを書く</h1>
+    <p class="text-muted" style="margin-top: 8px;">質問に答えて、あなたの想いを記録しましょう。</p>
+</div>
+
+<div class="tab-nav" style="margin-bottom: 24px;">
+    <div class="tab-item active" onclick="this.parentElement.querySelectorAll('.tab-item').forEach(e => e.classList.remove('active')); this.classList.add('active');">Level 1 (必須)</div>
+    <div class="tab-item" onclick="this.parentElement.querySelectorAll('.tab-item').forEach(e => e.classList.remove('active')); this.classList.add('active');">Level 2 (推奨)</div>
+    <div class="tab-item" onclick="this.parentElement.querySelectorAll('.tab-item').forEach(e => e.classList.remove('active')); this.classList.add('active');">Level 3 (詳細)</div>
+</div>
+
+<div style="display: flex; gap: 16px; margin-bottom: 32px;">
+    <button class="btn btn-primary" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px;" onclick="app.navigate('ai_hearing')">
+        <span class="material-icons">mic</span> AIヒアリング
+    </button>
+    <button class="btn btn-secondary" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px;" onclick="app.showDialog('デザイン変更', 'ノートのテーマカラーやフォントを変更します。')">
+        <span class="material-icons">palette</span> デザイン変更
+    </button>
+</div>
+
+<div class="card">
+    <h3 style="border-bottom: 1px solid var(--color-border-light); padding-bottom: 12px; margin-bottom: 24px;">基本情報</h3>
+    <div class="form-group">
+        <label class="form-label">氏名 <span class="badge badge-level">必須</span></label>
+        <input type="text" value="山田 太郎">
+    </div>
+    <div class="form-group">
+        <label class="form-label">生年月日 <span class="badge badge-level">必須</span></label>
+        <input type="date" value="1950-01-01">
+    </div>
+    <div class="form-group">
+        <label class="form-label">本籍地</label>
+        <input type="text" placeholder="都道府県・市区町村">
+    </div>
+</div>
+
+<div class="card">
+    <h3 style="border-bottom: 1px solid var(--color-border-light); padding-bottom: 12px; margin-bottom: 24px;">医療・介護</h3>
+    <div class="form-group">
+        <label class="form-label">かかりつけ医</label>
+        <input type="text" placeholder="病院名・医師名">
+    </div>
+    <div class="form-group">
+        <label class="form-label">延命治療の希望</label>
+        <select>
+            <option>希望する</option>
+            <option selected>希望しない</option>
+            <option>家族に任せる</option>
+        </select>
+        <p class="text-muted" style="font-size: 12px; margin-top: 8px;">※この項目は家族にとって重要な判断材料になります。</p>
+    </div>
+    <div class="form-group">
+        <label class="form-label">詳細な希望・メッセージ</label>
+        <textarea rows="4" placeholder="具体的な希望があれば記入してください"></textarea>
+    </div>
+</div>
+
+<div class="text-center text-muted" style="margin-top: 32px; font-size: 12px; display: flex; align-items: center; justify-content: center; gap: 4px;">
+    <span class="material-icons" style="font-size: 16px;">cloud_done</span> 自動保存されました
+</div>
